@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="card">
+    <h1>Age Calculator</h1>
+    <p class="subtitle">Enter Your Date of Birth</p>
+
+    <input type="date" id="dob" />
+    <button onclick="calculate()">Calculate</button>
+
+    <div id="results" class="hidden">
+
+      <div class="age-section">
+        <p>Years: <span id="res-years">0</span></p>
+        <p>Months: <span id="res-months">0</span></p>
+        <p>Days: <span id="res-days">0</span></p>
+      </div>
+
+      <div class="lifetime-section">
+        <h2>Total Life Time</h2>
+        <div class="live-row">
+          <span class="live-label">Hours:</span>
+          <span class="live-value" id="live-hours">0</span>
+          <span class="live-dot" id="dot-h"></span>
+        </div>
+        <div class="live-row">
+          <span class="live-label">Minutes:</span>
+          <span class="live-value" id="live-minutes">0</span>
+          <span class="live-dot" id="dot-m"></span>
+        </div>
+        <div class="live-row">
+          <span class="live-label">Seconds:</span>
+          <span class="live-value running" id="live-seconds">0</span>
+          <span class="live-dot active" id="dot-s"></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="values.js"></script>
+</body>
+</html>
+
+
+echo "# Age_Calculator-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/kavikumar03/Age_Calculator-.git
+git push -u origin main
